@@ -4,7 +4,8 @@
 #修改添加目录后请更新此文档
 #
 目录结构
-├── aocops  # django 主配置目录, setting.py 主配置文件一般不会修改
+
+aocops  # django 主配置目录, setting.py 主配置文件一般不会修改
 │   ├── __init__.py
 │   ├── __init__.pyc
 │   ├── settings.py
